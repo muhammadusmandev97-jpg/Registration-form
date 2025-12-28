@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="icon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<style>
+    
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+max-width: 650px;
+margin: auto;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+/*style input Container
+
+.container_input{
+display: flex;
+width: 40%;
+margin-bottom: 16px;
+}  */
+
+/*style The Icon */
+
+.icon{
+width: 50px;
+padding: 12px;
+background-color: plum;
+color: black;
+text-align: center;
+}
+
+/*style The input field */
+
+.input_field{
+width: 80%;
+padding: 10px;
+}
+
+.input_field:focus{
+    border: 2px solid yellow;
+}
+
+
+#first{
+    width: 68%;
+    padding: 8px;
+}
+
+#second{
+    width: 90%;
+}
+
+/*style The input field */
+
+.btn{
+    width: 100;
+    padding: 15px 20px;
+    border: none;
+    background-color:plum ;
+    color: black;
+    cursor: pointer;
+}
+
+#third{
+    text-align: center;
+     width: 70%;
+}
+
+#fourth{
+    width: 90%;
+     padding: 12px;
+}
+
+#fivth{
+    width: 90%;
+     padding: 12px;
+}
+
+#Six{
+    width: 90%;
+     padding: 12px;
+}
+
+.btn:hover{
+    background-color: grey;
+}
+
+.Acadmy{
+width: 400px; 
+height: 400px;
+align-items: end;
+}
+
+</style>
+
+
+<body bgcolor="aqua">
+<!--
+<div>
+<img src="assests/Qadri online Academy.jpg" class="Acadmy" >
+</div>
+
+-->
+
+<!--style="width: 200px; height: 200px;"-->
+
+
+    <h1><ins><i><center>Qadri Online Acadmy</center></i></ins></h1>
+
+    <img src="" alt="">
+<form>
+
+<table align="center" width="700" cellpadding="10">
+
+<tr>
+    <td colspan="2" align="center">
+<h1><ins><i>Student Registration Form</i></ins></h1>
+    </td>
+</tr>
+
+<div class="container_input">
+<tr>
+    <td>Student Name:</td>
+    <td>
+<i class="fa-solid fa-circle-user icon"></i>
+<input class="input_field" type="text" size="21" placeholder="First Name"/> 
+    </td>
+</tr>
+</div>
+
+<div class="container_input">
+<tr>
+    <td>Father Name:</td>
+    <td>
+<i class="fa-solid fa-circle-user icon"></i>
+<input class="input_field" type="text" size="50" placeholder="Father Name"/></td>
+</tr>
+</div>
+
+
+<div class="container_input">
+<tr>
+    <td>Date Of Birth:</td>
+    <td><input id="second" class="input_field" type="date"/></td>
+</tr>
+</div>
+
+
+<div class="container_input">
+<tr>
+    <td>Mobile Number:</td>
+    <td>
+        <i class="fa-solid fa-phone-volume icon"></i>
+<input type="text" size="1" placeholder="+92"/> -
+<input  class="input_field" id="first"  placeholder="Mobile Number"/>
+    </td>
+</tr>
+</div>
+
+
+<div class="container_input">
+<tr>
+    <td>Email ID:</td>
+    <td>
+        <i class="fa-solid fa-envelope icon"></i>
+        <input class="input_field" type="text" size="51" placeholder="Email ID"/></td>
+</tr>
+</div>
+
+
+<div class="container_input">
+<tr>
+    <td>Password:</td>
+    <td>
+        <i class="fa-solid fa-key icon"></i>
+        <input class="input_field" type="Password" size="51" placeholder="Password"/></td>
+</tr>
+</div>
+
+
+<div class="container_input">
+<tr>
+    <td>Gender:</td>
+<td><input type="Radio" name="g"/>Male
+<input type="Radio" name="g"/>Female
+<input type="Radio" name="g"/>Others</td>
+</tr>
+</div>
+
+
+<div class="container_input">
+<tr>
+<td> Course:</td>
+<td>
+    <select id="fivth" class="input_field">
+<option>select Course</option>
+<option>PHP</option>
+<option>Java Script</option>
+<option>React</option>
+    </select>
+</td>
+</tr>
+</div>
+
+<div class="container_input">
+<tr>
+<td> Last Qualification:</td>
+<td>
+    <select id="Six" class="input_field">
+<option>Last Qualification</option>
+<option>Matriculation</option>
+<option>Under Matriculation</option>
+<option>Intermediate</option>
+    </select>
+</td>
+</tr>
+</div>
+
+
+<div class="container_input">
+<tr>
+<td> City:</td>
+<td>
+    <select id="fourth" class="input_field">
+<option>select City</option>
+<option>Karachi</option>
+<option>Lahore</option>
+<option>Punjab</option>
+    </select>
+</td>
+</tr>
+</div>
+
+<div class="container_input">
+<tr>
+    <td>Student Photo:</td>
+    <td><input type="File"/></td>
+</tr>
+</div>
+
+
+<div class="container_input">
+<tr>
+    <td>Adress:</td>
+    <td><textarea cols="48" rows="5" placeholder="Enter Your Complete Address (10 Characters)"></textarea></td>
+</tr>
+</div>
+
+
+<div class="container_input">
+<tr>
+<td colspan="2" align="center">
+    <button class="btn" id="third" >Register</button>
+    <!--
+<input class="input_field" id="third" class="btn" type="submit" value="Register" >-->
+</tr>
+
+</div>
+
+
+
+</table>
+</form>
+
+
+
+</body>
+</html>
